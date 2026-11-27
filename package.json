@@ -1,11 +1,22 @@
 {
   "name": "expressjs",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Express practice app with a browser-local daily habit tracker",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "build": "node scripts/build.cjs",
+    "lint": "eslint .",
+    "format": "prettier --write --no-error-on-unmatched-pattern app.js routes utlis public views/habits.html scripts tests package.json jsconfig.json eslint.config.js playwright.config.js .prettierrc.json .github/workflows/sdlc-ci.yml docs/sdlc/tasks/37",
+    "format:check": "prettier --check --no-error-on-unmatched-pattern app.js routes utlis public views/habits.html scripts tests package.json jsconfig.json eslint.config.js playwright.config.js .prettierrc.json .github/workflows/sdlc-ci.yml docs/sdlc/tasks/37",
+    "typecheck": "tsc --project jsconfig.json",
+    "test": "npm run test:unit && npm run test:integration",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:integration": "node --test tests/integration/*.test.cjs",
+    "test:coverage": "c8 --all --include=app.js --include=routes/*.js --include=utlis/*.js --include=public/habits-state.mjs --include=public/habits.mjs --reporter=text --reporter=html --reporter=json-summary --check-coverage --lines=90 --functions=90 --branches=90 --statements=90 node --test tests/unit/*.test.mjs tests/integration/*.test.cjs",
+    "test:e2e": "playwright test",
+    "security": "node scripts/security.cjs && npm audit --audit-level=high"
   },
   "keywords": [],
   "author": "",
@@ -15,5 +26,20 @@
     "body-parser": "^2.2.2",
     "express": "^5.2.1",
     "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.65.1",
+    "@types/express": "5.0.6",
+    "@types/jsdom": "30.0.0",
+    "@types/node": "26.6.11",
+    "@types/supertest": "7.2.1",
+    "c8": "12.0.0",
+    "eslint": "10.15.0",
+    "globals": "17.14.0",
+    "jsdom": "29.1.1",
+    "prettier": "3.10.1",
+    "supertest": "7.3.2",
+    "typescript": "7.0.2"
   }
 }
