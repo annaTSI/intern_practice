@@ -1,0 +1,1 @@
+Implement a small approved feature from the existing backlog. Follow AGENTS.md and spawn actual named agents. Verify project settings first. Create or reuse one Trello card, record each handoff, implement on feature branch, independently test and review, create PR, and stop at final human merge approval. Report all twelve gates and blockers. Do not fabricate evidence.
