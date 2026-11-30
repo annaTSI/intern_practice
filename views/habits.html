@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A little structure for a better day. Your simple morning and evening habit checklist."
+    />
+    <title>Daily rhythm · Habit tracker</title>
+    <link rel="stylesheet" href="/habits/assets/habits.css" />
+    <script type="module" src="/habits/assets/habits-entry.mjs"></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="/habits"
+          ><span class="brand-icon" aria-hidden="true">✳</span> daily
+          rhythm<span class="brand-dot">.</span></a
+        >
+        <span class="badge">A little better, every day</span>
+      </header>
+      <main>
+        <div class="intro">
+          <p class="eyebrow">YOUR DAILY CHECK-IN</p>
+          <h1>Small habits.<br /><span>A good day.</span></h1>
+          <p class="subtitle">Make space for what matters, morning to night.</p>
+          <time id="today" class="date">Today</time>
+        </div>
+        <section class="day-summary" aria-labelledby="progress-title">
+          <div class="summary-heading">
+            <div>
+              <h2 id="progress-title">Today's progress</h2>
+              <p id="completed" role="status" aria-live="polite">
+                0 of 8 habits complete
+              </p>
+            </div>
+            <span id="percent" class="percent" aria-hidden="true">0%</span>
+          </div>
+          <progress
+            id="day-progress"
+            max="8"
+            value="0"
+            aria-label="Today's completed habits"
+          ></progress>
+          <p class="encouragement">
+            Every check is a small win. Start wherever you are.
+          </p>
+        </section>
+        <div class="checklists">
+          <section class="habit-card morning" aria-labelledby="morning-title">
+            <div class="card-heading">
+              <span class="day-icon" aria-hidden="true">☀</span
+              ><span class="period">START FRESH</span
+              ><span
+                id="morning-count"
+                class="section-count"
+                aria-label="Morning completion"
+                >0 / 4</span
+              >
+            </div>
+            <h2 id="morning-title">Morning</h2>
+            <p class="card-description">Set a gentle intention for the day.</p>
+            <fieldset>
+              <legend class="sr-only">Morning habits</legend>
+              <label class="habit"
+                ><input
+                  type="checkbox"
+                  id="water"
+                  data-section="morning"
+                /><span
+                  ><strong>Drink a glass of water</strong
+                  ><small>A little hydration before the day begins</small></span
+                ></label
+              >
+              <label class="habit"
+                ><input type="checkbox" id="move" data-section="morning" /><span
+                  ><strong>Move for 10 minutes</strong
+                  ><small>Stretch, walk, or find your own rhythm</small></span
+                ></label
+              >
+              <label class="habit"
+                ><input
+                  type="checkbox"
+                  id="breathe"
+                  data-section="morning"
+                /><span
+                  ><strong>Take a mindful moment</strong
+                  ><small>Five slow breaths. Just be here.</small></span
+                ></label
+              >
+              <label class="habit"
+                ><input type="checkbox" id="plan" data-section="morning" /><span
+                  ><strong>Choose today's priority</strong
+                  ><small
+                    >One thing that would make today feel good</small
+                  ></span
+                ></label
+              >
+            </fieldset>
+            <p class="card-footer">Begin with intention.</p>
+          </section>
+          <section class="habit-card evening" aria-labelledby="evening-title">
+            <div class="card-heading">
+              <span class="day-icon" aria-hidden="true">☾</span
+              ><span class="period">WIND DOWN</span
+              ><span
+                id="evening-count"
+                class="section-count"
+                aria-label="End of day completion"
+                >0 / 4</span
+              >
+            </div>
+            <h2 id="evening-title">End of day</h2>
+            <p class="card-description">Slow down and leave room for rest.</p>
+            <fieldset>
+              <legend class="sr-only">End of day habits</legend>
+              <label class="habit"
+                ><input
+                  type="checkbox"
+                  id="reflect"
+                  data-section="evening"
+                /><span
+                  ><strong>Reflect on the day</strong
+                  ><small>Notice one win, however small</small></span
+                ></label
+              >
+              <label class="habit"
+                ><input
+                  type="checkbox"
+                  id="gratitude"
+                  data-section="evening"
+                /><span
+                  ><strong>Find a moment of gratitude</strong
+                  ><small>Think of something you're thankful for</small></span
+                ></label
+              >
+              <label class="habit"
+                ><input
+                  type="checkbox"
+                  id="prepare"
+                  data-section="evening"
+                /><span
+                  ><strong>Get ready for tomorrow</strong
+                  ><small>Clear a little space for a fresh start</small></span
+                ></label
+              >
+              <label class="habit"
+                ><input
+                  type="checkbox"
+                  id="unplug"
+                  data-section="evening"
+                /><span
+                  ><strong>Unplug before bed</strong
+                  ><small
+                    >Put the screens away and let yourself rest</small
+                  ></span
+                ></label
+              >
+            </fieldset>
+            <p class="card-footer">End with a little kindness.</p>
+          </section>
+        </div>
+        <noscript
+          ><p class="storage-status">
+            Enable JavaScript for progress tracking and daily saving. You can
+            still check the habits on this page.
+          </p></noscript
+        >
+        <p id="storage-status" class="storage-status" role="status">
+          Loading your daily checklist…
+        </p>
+      </main>
+      <footer class="page-footer">
+        <span>Consistency over perfection.</span
+        ><span>Your pace. Your progress.</span>
+      </footer>
+    </div>
+  </body>
+</html>

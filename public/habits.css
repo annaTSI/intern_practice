@@ -1,0 +1,351 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #233d35;
+  background: #f3f7f4;
+  font-size: 16px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.shell {
+  max-width: 1080px;
+  margin: auto;
+  padding: 0 36px;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 0;
+  border-bottom: 1px solid #dce5df;
+  gap: 20px;
+}
+.brand {
+  color: #233d35;
+  text-decoration: none;
+  font-weight: 750;
+  font-size: 1.25rem;
+  letter-spacing: -0.04em;
+  display: flex;
+  align-items: center;
+}
+.brand-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  border-radius: 10px;
+  background: #dbe9dc;
+  color: #386747;
+  font-size: 1.65rem;
+  margin-right: 10px;
+}
+.brand-dot {
+  color: #6a8a6b;
+}
+.badge {
+  color: #51665d;
+  font-size: 0.875rem;
+}
+main {
+  padding: 46px 0 30px;
+}
+.intro {
+  position: relative;
+  margin-bottom: 30px;
+}
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+  color: #577263;
+  margin: 0 0 16px;
+}
+h1 {
+  font-size: clamp(2.5rem, 5vw, 3.4rem);
+  line-height: 1.13;
+  letter-spacing: -0.055em;
+  margin: 0;
+  font-weight: 700;
+}
+h1 span {
+  color: #6d8c72;
+}
+.subtitle {
+  color: #5c7066;
+  margin: 16px 0 0;
+  line-height: 1.6;
+}
+.date {
+  display: block;
+  color: #52695d;
+  font-size: 0.875rem;
+  margin-top: 16px;
+}
+.day-summary {
+  background: #e7efe7;
+  border: 1px solid #d6e2d5;
+  border-radius: 16px;
+  padding: 23px 28px;
+  margin-bottom: 28px;
+}
+.summary-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+.summary-heading h2 {
+  font-size: 1rem;
+  margin: 0 0 5px;
+}
+#completed {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #526557;
+}
+.percent {
+  font-size: 1.8rem;
+  font-weight: 650;
+  letter-spacing: -0.05em;
+}
+progress {
+  display: block;
+  width: 100%;
+  height: 9px;
+  border: 0;
+  border-radius: 10px;
+  margin: 18px 0 12px;
+  overflow: hidden;
+  background: #cfddcd;
+  accent-color: #5c805c;
+}
+progress::-webkit-progress-bar {
+  background: #cfddcd;
+  border-radius: 10px;
+}
+progress::-webkit-progress-value {
+  background: #5c805c;
+  border-radius: 10px;
+  transition: width 0.2s;
+}
+progress::-moz-progress-bar {
+  background: #5c805c;
+  border-radius: 10px;
+}
+.encouragement {
+  margin: 0;
+  color: #536b58;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+.checklists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.habit-card {
+  background: #fff;
+  border: 1px solid #dfe7e1;
+  border-radius: 18px;
+  padding: 26px 28px 0;
+  box-shadow: 0 4px 16px #233d3503;
+}
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.day-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #fbf0d8;
+  color: #87631e;
+  font-size: 1.6rem;
+}
+.evening .day-icon {
+  background: #efebf8;
+  color: #6d5d95;
+}
+.period {
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  color: #756137;
+}
+.evening .period {
+  color: #72648b;
+}
+.section-count {
+  margin-left: auto;
+  color: #607169;
+  background: #f1f5f2;
+  border-radius: 7px;
+  padding: 5px 9px;
+  font-size: 0.875rem;
+}
+.habit-card h2 {
+  margin: 0 0 7px;
+  font-size: 1.65rem;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+.card-description {
+  color: #61736a;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0 0 22px;
+}
+fieldset {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  min-width: 0;
+}
+.habit {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  padding: 17px 0;
+  border-top: 1px solid #edf0ed;
+  cursor: pointer;
+}
+.habit input {
+  appearance: none;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  margin: 1px 0 0;
+  border: 1.5px solid #aabbb0;
+  border-radius: 6px;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+  background: white;
+}
+.habit input:checked {
+  background: #5b7e5a;
+  border-color: #5b7e5a;
+}
+.habit input:checked::before {
+  content: "✓";
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+}
+.habit strong {
+  display: block;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.habit small {
+  display: block;
+  color: #67786e;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  margin-top: 3px;
+}
+.habit input:checked + span strong {
+  color: #687d6c;
+  text-decoration: line-through;
+  text-decoration-color: #9eafa0;
+}
+:focus-visible {
+  outline: 3px solid #386347;
+  outline-offset: 5px;
+}
+.card-footer {
+  margin: 8px -28px 0;
+  padding: 16px 28px;
+  background: #fcfaf5;
+  color: #756843;
+  border-radius: 0 0 18px 18px;
+  font-size: 0.8125rem;
+}
+.evening .card-footer {
+  background: #f7f5fb;
+  color: #74658a;
+}
+.storage-status {
+  font-size: 0.8125rem;
+  color: #607469;
+  text-align: center;
+  margin: 24px auto 0;
+  line-height: 1.6;
+  max-width: 650px;
+}
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #dce5df;
+  padding: 22px 0 28px;
+  gap: 15px;
+  color: #65786b;
+  font-size: 0.8125rem;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+@media (min-width: 800px) {
+  .date {
+    position: absolute;
+    bottom: 5px;
+    right: 0;
+  }
+}
+@media (max-width: 650px) {
+  .shell {
+    padding: 0 20px;
+  }
+  .topbar {
+    padding: 22px 0;
+  }
+  .badge {
+    display: none;
+  }
+  main {
+    padding-top: 32px;
+  }
+  .checklists {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .habit-card {
+    padding-left: 23px;
+    padding-right: 23px;
+  }
+  .card-footer {
+    margin-left: -23px;
+    margin-right: -23px;
+    padding-left: 23px;
+  }
+  .day-summary {
+    padding: 22px;
+  }
+  .page-footer {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  progress::-webkit-progress-value {
+    transition: none;
+  }
+}
