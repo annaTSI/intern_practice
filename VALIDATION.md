@@ -1,0 +1,1 @@
+Validated all nine TOML files with Python tomllib and tracker script syntax with compile(). No live API, Codex runtime, GitHub CI or repository tests performed. CI example intentionally fails until configured. Agent config keys require installed-version confirmation.
